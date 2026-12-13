@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travaling Sri Lanka — Wildlife Jeep Safaris & Cultural Triangle Tours</title>
+<meta name="description" content="Private 4x4 jeep safaris in Minneriya, Kaudulla & Hurulu Eco Park plus Polonnaruwa ancient city tours. Expert local trackers, hotel pickup from Dambulla, Sigiriya, Habarana.">
+<!-- Google Fonts: editorial serif + modern sans -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TRAVALING SRI LANKA — DESIGN SYSTEM
+   Palette: jungle green #1B4332 · sunset gold #D4A373 / #E09F3E
+            cream #FAF9F6 · charcoal #1F2937
+   ============================================================ */
+:root{
+  --green:#1B4332;
+  --green-deep:#0F2E22;
+  --green-soft:#2D6A4F;
+  --gold:#D4A373;
+  --gold-bright:#E09F3E;
+  --cream:#FAF9F6;
+  --charcoal:#1F2937;
+  --muted:#6B7280;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,46,34,.12);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Plus Jakarta Sans',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--charcoal);background:var(--cream);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;color:var(--green-deep)}
+section{padding:90px 5%;scroll-margin-top:80px}
+.container{max-width:1200px;margin:0 auto}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:12px}
+.section-title{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:14px}
+.section-sub{color:var(--muted);max-width:640px;margin:0 auto 50px}
+.center{text-align:center}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:.95rem;
+  padding:14px 28px;border-radius:999px;border:none;cursor:pointer;text-decoration:none;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn-gold{background:linear-gradient(135deg,var(--gold-bright),var(--gold));color:var(--green-deep);box-shadow:0 6px 18px rgba(224,159,62,.35)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(224,159,62,.45)}
+.btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn-outline:hover{background:#fff;color:var(--green-deep);transform:translateY(-3px)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-soft);transform:translateY(-3px)}
+
+/* ---------- Sticky Navbar ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .3s ease,box-shadow .3s ease}
+header.scrolled{background:rgba(250,249,246,.96);box-shadow:0 4px 20px rgba(15,46,34,.1);backdrop-filter:blur(10px)}
+nav{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 5%}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;transition:color .3s}
+header.scrolled .logo{color:var(--green-deep)}
+.logo svg{width:34px;height:34px}
+.logo-name{font-family:var(--serif);font-size:1.25rem;font-weight:800}
+.logo-name span{color:var(--gold-bright)}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+.nav-links a{text-decoration:none;font-size:.92rem;font-weight:600;color:rgba(255,255,255,.92);transition:color .2s;position:relative}
+header.scrolled .nav-links a{color:var(--charcoal)}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold-bright);transition:width .25s}
+.nav-links a:hover::after{width:100%}
+.nav-cta{padding:10px 22px}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;z-index:110}
+.hamburger span{width:26px;height:3px;border-radius:3px;background:#fff;transition:.3s}
+header.scrolled .hamburger span{background:var(--green-deep)}
+.hamburger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkbiy8FVU6KfoEDfq2Wf4DGpdu9FbWMne6Ae4urOCCEA&s=10') center/cover no-repeat var(--green-deep)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,46,34,.55) 0%,rgba(15,46,34,.35) 45%,rgba(15,46,34,.75) 100%)}
+.hero-content{position:relative;z-index:2;max-width:880px;padding:130px 5% 60px;color:#fff}
+.hero-content h1{font-size:clamp(2.4rem,5.5vw,4.2rem);color:#fff;margin-bottom:18px}
+.hero-content h1 em{font-style:italic;color:var(--gold)}
+.hero-content p{font-size:clamp(1rem,1.6vw,1.2rem);color:rgba(255,255,255,.9);max-width:640px;margin:0 auto 34px}
+.hero-badges{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-bottom:44px;font-size:.85rem;font-weight:600;letter-spacing:.05em}
+.hero-badges span{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.92)}
+.hero-badges svg{width:18px;height:18px;stroke:var(--gold-bright)}
+/* quick search bar */
+.search-bar{background:rgba(250,249,246,.97);border-radius:var(--radius);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:14px;padding:18px;max-width:900px;margin:0 auto;text-align:left}
+.search-bar .field{display:flex;flex-direction:column;gap:5px}
+.search-bar label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.search-bar select,.search-bar input{font-family:var(--sans);font-size:.95rem;font-weight:600;color:var(--charcoal);
+  padding:12px 14px;border:1.5px solid #E5E0D8;border-radius:10px;background:#fff;outline:none;transition:border-color .2s;width:100%}
+.search-bar select:focus,.search-bar input:focus{border-color:var(--gold-bright)}
+.search-bar .btn{align-self:end;height:47px;justify-content:center}
+
+/* ---------- Tour cards ---------- */
+.tours{background:#fff}
+.tour-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px}
+.tour-card{background:var(--cream);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .35s ease,box-shadow .35s ease}
+.tour-card:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(15,46,34,.18)}
+.card-img{position:relative;overflow:hidden;aspect-ratio:4/3}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tour-card:hover .card-img img{transform:scale(1.08)}
+.badge{position:absolute;top:14px;left:14px;background:rgba(15,46,34,.85);color:var(--gold);font-size:.75rem;font-weight:700;
+  padding:6px 14px;border-radius:999px;backdrop-filter:blur(4px)}
+.card-body{padding:24px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.25rem;margin-bottom:8px}
+.card-highlights{list-style:none;margin:12px 0 18px;flex:1}
+.card-highlights li{font-size:.9rem;color:var(--muted);padding:5px 0 5px 24px;position:relative}
+.card-highlights li::before{content:"";position:absolute;left:0;top:11px;width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--gold-bright),var(--gold))}
+.card-price{margin-bottom:16px;font-size:.85rem;color:var(--muted)}
+.card-price strong{font-family:var(--serif);font-size:1.5rem;color:var(--green);display:block}
+.tour-card .btn{justify-content:center}
+
+/* ---------- Why choose us ---------- */
+.why{background:var(--green);position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(212,163,115,.18),transparent 70%)}
+.why .section-title,.why .section-sub{color:#fff}
+.why .section-sub{color:rgba(255,255,255,.75)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px;position:relative;z-index:2}
+.feature{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);
+  padding:32px 26px;transition:transform .3s,background .3s}
+.feature:hover{transform:translateY(-6px);background:rgba(255,255,255,.1)}
+.feature-icon{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--gold-bright),var(--gold));
+  display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.feature-icon svg{width:28px;height:28px;stroke:var(--green-deep)}
+.feature h3{color:#fff;font-size:1.1rem;margin-bottom:8px;font-family:var(--sans);font-weight:700}
+.feature p{font-size:.9rem;color:rgba(255,255,255,.78)}
+
+/* ---------- Booking ---------- */
+.booking-wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:50px;align-items:start}
+.booking-side{position:sticky;top:110px}
+.booking-side h2{margin-bottom:14px}
+.booking-side p{color:var(--muted);margin-bottom:24px}
+.perks{list-style:none}
+.perks li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;font-size:.95rem;font-weight:600;color:var(--charcoal)}
+.perks svg{flex:none;width:22px;height:22px;stroke:var(--green);margin-top:2px}
+.booking-form{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:36px}
+.booking-form h3{font-size:1.4rem;margin-bottom:22px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-field{display:flex;flex-direction:column;gap:6px}
+.form-field.full{grid-column:1/-1}
+.form-field label{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.form-field input,.form-field select,.form-field textarea{font-family:var(--sans);font-size:.95rem;padding:13px 15px;
+  border:1.5px solid #E5E0D8;border-radius:10px;background:var(--cream);outline:none;transition:border-color .2s;width:100%}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--gold-bright)}
+.form-field .err{display:none;font-size:.78rem;color:#C0392B;font-weight:600}
+.form-field.invalid input,.form-field.invalid select{border-color:#C0392B}
+.form-field.invalid .err{display:block}
+.guest-row{display:flex;align-items:center;justify-content:space-between;background:var(--cream);border:1.5px solid #E5E0D8;border-radius:10px;padding:8px 14px}
+.guest-row .stepper{display:flex;align-items:center;gap:12px}
+.guest-row button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--green);background:#fff;color:var(--green);
+  font-size:1.1rem;font-weight:700;cursor:pointer;transition:.2s}
+.guest-row button:hover{background:var(--green);color:#fff}
+.guest-row .count{font-weight:700;min-width:20px;text-align:center}
+.price-box{grid-column:1/-1;background:linear-gradient(135deg,var(--green),var(--green-soft));border-radius:12px;
+  padding:20px 24px;color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.price-box .lbl{font-size:.85rem;opacity:.85}
+.price-box .total{font-family:var(--serif);font-size:1.9rem;color:var(--gold)}
+.price-box .note{width:100%;font-size:.75rem;opacity:.7}
+.booking-form .btn{justify-content:center;width:100%;grid-column:1/-1;font-size:1.02rem;padding:16px}
+
+/* ---------- Gallery ---------- */
+.gallery-sec{background:#fff}
+.gallery-grid{columns:3;column-gap:18px}
+.g-item{break-inside:avoid;margin-bottom:18px;border-radius:var(--radius);overflow:hidden;cursor:zoom-in;position:relative}
+.g-item img{width:100%;transition:transform .55s ease}
+.g-item:hover img{transform:scale(1.06)}
+.g-item::after{content:"⤢ View";position:absolute;inset:auto 0 0 0;padding:34px 16px 12px;color:#fff;font-size:.8rem;font-weight:700;
+  background:linear-gradient(transparent,rgba(15,46,34,.75));opacity:0;transition:opacity .3s}
+.g-item:hover::after{opacity:1}
+/* lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(15,20,16,.92);z-index:200;display:none;align-items:center;justify-content:center;padding:4%}
+.lightbox.open{display:flex;animation:fadeIn .25s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.lightbox img{max-width:92%;max-height:88vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb-close,.lb-nav{position:absolute;background:rgba(255,255,255,.12);border:none;color:#fff;font-size:1.6rem;width:52px;height:52px;
+  border-radius:50%;cursor:pointer;transition:.2s;display:flex;align-items:center;justify-content:center}
+.lb-close{top:24px;right:24px}
+.lb-nav:hover,.lb-close:hover{background:var(--gold-bright);color:var(--green-deep)}
+.lb-prev{left:24px;top:50%;transform:translateY(-50%)}
+.lb-next{right:24px;top:50%;transform:translateY(-50%)}
+.lb-caption{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.9);font-size:.9rem;letter-spacing:.05em}
+
+/* ---------- Testimonials ---------- */
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.testi{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);position:relative}
+.testi .stars{color:var(--gold-bright);font-size:1rem;letter-spacing:3px;margin-bottom:14px}
+.testi p{font-size:.95rem;color:var(--muted);font-style:italic;margin-bottom:20px}
+.testi-author{display:flex;align-items:center;gap:14px}
+.testi-author img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.testi-author strong{display:block;font-size:.95rem;color:var(--green-deep)}
+.testi-author span{font-size:.8rem;color:var(--muted)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--green-deep);color:rgba(255,255,255,.85);padding:70px 5% 0}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:44px;padding-bottom:50px}
+footer h4{font-family:var(--sans);color:#fff;font-size:1rem;font-weight:700;margin-bottom:18px;letter-spacing:.05em}
+footer p,footer a{font-size:.9rem;color:rgba(255,255,255,.72);text-decoration:none;line-height:1.9}
+footer a:hover{color:var(--gold)}
+.f-links{list-style:none}
+.f-links li{padding:4px 0}
+.socials{display:flex;gap:12px;margin-top:16px}
+.socials a{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;transition:.25s}
+.socials a:hover{background:var(--gold-bright);border-color:var(--gold-bright)}
+.socials svg{width:17px;height:17px;fill:rgba(255,255,255,.85)}
+.socials a:hover svg{fill:var(--green-deep)}
+.newsletter{display:flex;margin-top:12px;border-radius:999px;overflow:hidden;border:1px solid rgba(255,255,255,.25)}
+.newsletter input{flex:1;background:transparent;border:none;padding:12px 18px;color:#fff;font-family:var(--sans);font-size:.9rem;outline:none;min-width:0}
+.newsletter input::placeholder{color:rgba(255,255,255,.5)}
+.newsletter button{background:var(--gold-bright);border:none;color:var(--green-deep);font-weight:700;padding:0 20px;cursor:pointer;font-family:var(--sans)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:22px 5%;text-align:center;font-size:.8rem;color:rgba(255,255,255,.5)}
+
+/* ---------- Floating WhatsApp ---------- */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:150;width:58px;height:58px;border-radius:50%;background:#25D366;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45);transition:transform .25s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.wa-float::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid #25D366;animation:pulse 2s infinite}
+@keyframes pulse{0%{transform:scale(.9);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+/* ---------- Confirmation modal ---------- */
+.modal{position:fixed;inset:0;background:rgba(15,20,16,.75);z-index:300;display:none;align-items:center;justify-content:center;padding:5%}
+.modal.open{display:flex;animation:fadeIn .25s ease}
+.modal-card{background:var(--cream);border-radius:20px;max-width:520px;width:100%;padding:40px;text-align:center;
+  box-shadow:0 30px 80px rgba(0,0,0,.4);animation:popIn .3s ease}
+@keyframes popIn{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.check-wrap{width:74px;height:74px;margin:0 auto 20px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center}
+.check-wrap svg{width:36px;height:36px;stroke:var(--gold)}
+.modal-card h3{font-size:1.5rem;margin-bottom:8px}
+.modal-card p{color:var(--muted);font-size:.92rem;margin-bottom:20px}
+.summary{background:#fff;border-radius:12px;padding:18px 22px;text-align:left;margin-bottom:24px;border:1.5px solid #EDE8DF}
+.summary div{display:flex;justify-content:space-between;padding:6px 0;font-size:.9rem}
+.summary div span:first-child{color:var(--muted)}
+.summary div span:last-child{font-weight:700;color:var(--green-deep)}
+.summary .grand{border-top:1.5px dashed #E5E0D8;margin-top:8px;padding-top:12px}
+.summary .grand span:last-child{font-family:var(--serif);font-size:1.25rem;color:var(--gold-bright)}
+
+/* ---------- Reveal on scroll ---------- */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media(max-width:960px){
+  .booking-wrap{grid-template-columns:1fr}
+  .booking-side{position:static}
+  .gallery-grid{columns:2}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-bar{grid-template-columns:1fr 1fr}
+  .search-bar .btn{grid-column:1/-1}
+}
+@media(max-width:640px){
+  section{padding:64px 6%}
+  .hamburger{display:flex}
+  .nav-links{position:fixed;inset:0;background:var(--green-deep);flex-direction:column;justify-content:center;gap:34px;
+    transform:translateX(100%);transition:transform .35s ease;z-index:105}
+  .nav-links.open{transform:none}
+  .nav-links a{color:#fff !important;font-size:1.25rem}
+  header.scrolled .hamburger span{background:#fff}
+  .search-bar{grid-template-columns:1fr;padding:16px}
+  .form-grid{grid-template-columns:1fr}
+  .gallery-grid{columns:1}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-content{padding-top:110px}
+}
+</style>
+<base target="_blank">
+</head>
+<body>
+
+<!-- ================= STICKY NAVBAR ================= -->
+<header id="header">
+  <nav>
+    <a href="#home" class="logo">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#E09F3E"/><path d="M7 15c1.5-4 4-6 5-6s3.5 2 5 6" stroke="#1B4332" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="9" r="1.4" fill="#1B4332"/></svg>
+      <span class="logo-name">Travaling <span>Sri Lanka</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#safaris">Safari Packages</a></li>
+      <li><a href="#cultural">Cultural Tours</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#booking" class="btn btn-gold nav-cta">Book Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home" style="padding:0">
+  <div class="hero-content">
+    <h1>Experience the <em>Untamed Heart</em> of Sri Lanka</h1>
+    <p>Private 4x4 jeep safaris through the legendary Cultural Triangle — witness "The Gathering" of wild elephants, ancient kingdoms, and sunsets you'll never forget.</p>
+    <div class="hero-badges">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Licensed National Park Guides</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Hotel Pickup &amp; Drop-off</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> 4.9 ★ from 1,200+ Travelers</span>
+    </div>
+
+    <!-- Quick availability bar -->
+    <form class="search-bar" id="quickSearch">
+      <div class="field">
+        <label for="qs-tour">Select Tour</label>
+        <select id="qs-tour">
+          <option value="minneriya">Minneriya Jeep Safari</option>
+          <option value="kaudulla">Kaudulla Jeep Safari</option>
+          <option value="hurulu">Hurulu Eco Park Safari</option>
+          <option value="polonnaruwa">Polonnaruwa Combo Tour</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="qs-date">Date</label>
+        <input type="date" id="qs-date" required>
+      </div>
+      <div class="field">
+        <label for="qs-guests">Guests</label>
+        <select id="qs-guests">
+          <option value="1">1 Guest</option>
+          <option value="2" selected>2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+          <option value="5">5 Guests</option>
+          <option value="6">6 Guests</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-gold">Check Availability</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= SAFARI PACKAGES ================= -->
+<section class="tours" id="safaris">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Signature Experiences</span>
+      <h2 class="section-title">Safari &amp; Heritage Packages</h2>
+      <p class="section-sub">Hand-crafted journeys led by expert local trackers, in modified luxury 4x4 jeeps built for comfort and the perfect sighting angle.</p>
+    </div>
+    <div class="tour-grid">
+
+      <!-- Card 1: Minneriya -->
+      <article class="tour-card reveal">
+        <div class="card-img">
+          <img src="https://srilankaleisuretravels.iceiy.com/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-10-at-12.14.48-AM-1259x1536.jpeg" alt="Wild Asian elephants gathering at Minneriya tank" loading="lazy">
+          <span class="badge">3–4 Hours · Morning / Evening</span>
+        </div>
+        <div class="card-body">
+          <h3>Minneriya National Park Jeep Safari</h3>
+          <ul class="card-highlights">
+            <li>Witness "The Gathering" — hundreds of wild Asian elephants at the ancient tank</li>
+            <li>Lakeside golden-hour sunset views over the reservoir</li>
+            <li>Experienced tracker guides who read the park like a book</li>
+          </ul>
+          <div class="card-price"><strong>$45</strong>per person · private jeep from $120</div>
+          <button class="btn btn-green book-tour" data-tour="minneriya">Book This Tour</button>
+        </div>
+      </article>
+
+      <!-- Card 2: Kaudulla -->
+      <article class="tour-card reveal">
+        <div class="card-img">
+          <img src="https://srilankaleisuretravels.iceiy.com/wp-content/uploads/2025/02/geep-safari-768x512.jpg" alt="Scenic water reservoir at Kaudulla National Park" loading="lazy">
+          <span class="badge">3–4 Hours · Morning / Evening</span>
+        </div>
+        <div class="card-body">
+          <h3>Kaudulla National Park Jeep Safari</h3>
+          <ul class="card-highlights">
+            <li>Rich biodiversity — over 230 bird species for world-class birdwatching</li>
+            <li>Massive wild elephant herds roaming the open plains</li>
+            <li>Scenic drives along the great Kaudulla water reservoir</li>
+          </ul>
+          <div class="card-price"><strong>$42</strong>per person · private jeep from $115</div>
+          <button class="btn btn-green book-tour" data-tour="kaudulla">Book This Tour</button>
+        </div>
+      </article>
+
+      <!-- Card 3: Hurulu Eco Park -->
+      <article class="tour-card reveal">
+        <div class="card-img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGttVqteDdY_EBLlNWpt5O7s-Y3vfx1dSgVO13Zszbfw&s=10" alt="4x4 safari jeep on off-road forest trail" loading="lazy">
+          <span class="badge">3–4 Hours · Morning / Evening</span>
+        </div>
+        <div class="card-body">
+          <h3>Hurulu Eco Park Jeep Safari</h3>
+          <ul class="card-highlights">
+            <li>Evergreen forest trails through a UNESCO-designated biosphere reserve</li>
+            <li>Sri Lankan leopard, sloth bear &amp; elephant sightings</li>
+            <li>Peaceful off-road tracks away from the crowds</li>
+          </ul>
+          <div class="card-price"><strong>$48</strong>per person · private jeep from $130</div>
+          <button class="btn btn-green book-tour" data-tour="hurulu">Book This Tour</button>
+        </div>
+      </article>
+
+      <!-- Card 4: Polonnaruwa Combo -->
+      <article class="tour-card reveal" id="cultural">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1598890777032-bde83547a248?q=80&w=900&auto=format&fit=crop" alt="Ancient stone ruins of Polonnaruwa" loading="lazy">
+          <span class="badge">Full Day · 8+ Hours</span>
+        </div>
+        <div class="card-body">
+          <h3>Polonnaruwa Ancient City + Jeep Safari Combo</h3>
+          <ul class="card-highlights">
+            <li>Morning among UNESCO World Heritage ruins — Gal Vihara &amp; Royal Palace</li>
+            <li>Afternoon wildlife jeep safari at a nearby national park</li>
+            <li>The complete culture-meets-wildlife full-day experience</li>
+          </ul>
+          <div class="card-price"><strong>$85</strong>per person · includes park entry &amp; lunch</div>
+          <button class="btn btn-green book-tour" data-tour="polonnaruwa">Book This Tour</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="why">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">The Travaling Difference</span>
+      <h2 class="section-title">Why Choose Travaling Sri Lanka</h2>
+      <p class="section-sub">More than a safari — a professionally guided adventure designed around your comfort, safety, and the perfect moment.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature reveal">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 16h18M5 16l2-6h10l2 6M7 10V7h10v3"/><circle cx="7.5" cy="18.5" r="1.6"/><circle cx="16.5" cy="18.5" r="1.6"/></svg></div>
+        <h3>Modified Luxury 4x4 Jeeps</h3>
+        <p>Elevated seating, charging ports, and panoramic open sides for unobstructed wildlife viewing.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+        <h3>Expert Local Trackers</h3>
+        <p>Licensed guides born in the shadow of these parks — decades of tracking instinct on every drive.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Flexible Morning &amp; Evening Slots</h3>
+        <p>5:30 AM misty starts or 2:30 PM golden-hour drives — choose the light you want to remember.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+        <h3>Hotel Pickup &amp; Drop-off</h3>
+        <p>Complimentary transfers from Dambulla, Sigiriya, Habarana and Polonnaruwa — we come to you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOKING ================= -->
+<section id="booking">
+  <div class="container booking-wrap">
+    <div class="booking-side reveal">
+      <span class="eyebrow">Reserve Your Adventure</span>
+      <h2 class="section-title">Book Your Safari in 2 Minutes</h2>
+      <p>No prepayment required — reserve now, pay on arrival. Our team confirms every booking personally within 30 minutes via WhatsApp or email.</p>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Free cancellation up to 24 hours before your safari</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Park entry fees, water &amp; binoculars included</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Private or shared jeep options for every budget</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> 100% refund if "The Gathering" is a no-show*</li>
+      </ul>
+    </div>
+
+    <form class="booking-form reveal" id="bookingForm" novalidate>
+      <h3>Tour Booking Form</h3>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="b-name">Full Name</label>
+          <input type="text" id="b-name" placeholder="e.g. Emma Wilson" required>
+          <span class="err">Please enter your full name</span>
+        </div>
+        <div class="form-field">
+          <label for="b-email">Email</label>
+          <input type="email" id="b-email" placeholder="you@example.com" required>
+          <span class="err">Please enter a valid email</span>
+        </div>
+        <div class="form-field">
+          <label for="b-phone">WhatsApp / Phone</label>
+          <input type="tel" id="b-phone" placeholder="Tour Booking Form" required>
+          <span class="err">Please enter your phone number</span>
+        </div>
+        <div class="form-field">
+          <label for="b-tour">Select Package</label>
+          <select id="b-tour" required>
+            <option value="minneriya">Minneriya National Park Jeep Safari — $45</option>
+            <option value="kaudulla">Kaudulla National Park Jeep Safari — $42</option>
+            <option value="hurulu">Hurulu Eco Park Jeep Safari — $48</option>
+            <option value="polonnaruwa">Polonnaruwa Ancient City + Safari Combo — $85</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="b-slot">Safari Time Slot</label>
+          <select id="b-slot" required>
+            <option value="morning">Morning — 5:30 AM start</option>
+            <option value="afternoon">Afternoon — 2:30 PM start</option>
+            <option value="fullday">Full Day — Combo tour only</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="b-date">Safari Date</label>
+          <input type="date" id="b-date" required>
+          <span class="err">Please choose a date</span>
+        </div>
+
+        <!-- Guest steppers -->
+        <div class="form-field">
+          <label>Adults (13+)</label>
+          <div class="guest-row">
+            <span style="font-size:.85rem;color:var(--muted)">$<span id="adultPrice">45</span> each</span>
+            <div class="stepper">
+              <button type="button" data-guest="adults" data-dir="-1">−</button>
+              <span class="count" id="adultsCount">2</span>
+              <button type="button" data-guest="adults" data-dir="1">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Children (3–12)</label>
+          <div class="guest-row">
+            <span style="font-size:.85rem;color:var(--muted)">50% of adult rate</span>
+            <div class="stepper">
+              <button type="button" data-guest="children" data-dir="-1">−</button>
+              <span class="count" id="childrenCount">0</span>
+              <button type="button" data-guest="children" data-dir="1">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="b-pickup">Pickup Location</label>
+          <select id="b-pickup" required>
+            <option value="Dambulla">Dambulla</option>
+            <option value="Sigiriya">Sigiriya</option>
+            <option value="Habarana">Habarana</option>
+            <option value="Polonnaruwa">Polonnaruwa</option>
+            <option value="Other">Other (mention below)</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="b-hotel">Hotel / Accommodation</label>
+          <input type="text" id="b-hotel" placeholder="Optional — e.g. Cinnamon Lodge">
+        </div>
+        <div class="form-field full">
+          <label for="b-notes">Special Requests</label>
+          <textarea id="b-notes" rows="3" placeholder="Dietary needs, photography priorities, honeymoon surprise…"></textarea>
+        </div>
+
+        <!-- Live price calculator -->
+        <div class="price-box">
+          <div>
+            <div class="lbl">Estimated Total</div>
+            <div class="total" id="priceTotal">$90</div>
+          </div>
+          <div class="lbl" style="text-align:right" id="priceBreakdown">2 adults × $45</div>
+          <div class="note">*Final quote confirmed by our team. Children under 3 travel free. Pay on arrival — cash or card.</div>
+        </div>
+
+        <button type="submit" class="btn btn-gold">Confirm Booking Request</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery-sec" id="gallery">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Moments From The Wild</span>
+      <h2 class="section-title">Photo Gallery</h2>
+      <p class="section-sub">Real frames captured by our guides and guests across the Cultural Triangle. Click any photo to view it full-screen.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb-caption" id="lbCaption"></div>
+</div>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section id="reviews">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Traveler Stories</span>
+      <h2 class="section-title">What Our Guests Say</h2>
+      <p class="section-sub">Rated 4.9/5 by more than 1,200 international travelers on Google, TripAdvisor and GetYourGuide.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi reveal">
+        <div class="stars">★★★★★</div>
+        <p>"We counted over 200 elephants at Minneriya at sunset — our guide knew exactly where to position the jeep. The most magical three hours of our entire honeymoon."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=120&auto=format&fit=crop" alt="Emma W.">
+          <div><strong>Emma &amp; James Wilson</strong><span>United Kingdom · Minneriya Safari</span></div>
+        </div>
+      </div>
+      <div class="testi reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The Polonnaruwa combo is worth every cent. Ancient stone Buddhas in the morning, then a leopard sighting on the afternoon drive. Flawless logistics, spotless jeep."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=120&auto=format&fit=crop" alt="Marcus T.">
+          <div><strong>Marcus Turner</strong><span>Australia · Polonnaruwa Combo</span></div>
+        </div>
+      </div>
+      <div class="testi reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Booked at 9 PM via WhatsApp, confirmed in 10 minutes, picked up from our Habarana hotel at 5:15 AM sharp. Birdwatching at Kaudulla was world-class. Cannot recommend enough."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=120&auto=format&fit=crop" alt="Sofia R.">
+          <div><strong>Sofia Ramirez</strong><span>Spain · Kaudulla Safari</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <h4>Travaling Sri Lanka</h4>
+      <p>Private wildlife jeep safaris and cultural heritage tours across Sri Lanka's Cultural Triangle. Locally owned, expertly guided, unforgettable by design.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 3.2.15 4.7 1.66 4.85 4.85.06 1.27.07 1.65.07 4.88s-.01 3.6-.07 4.88c-.15 3.18-1.64 4.7-4.85 4.85-1.3.06-1.7.07-4.9.07s-3.6-.01-4.9-.07c-3.2-.15-4.7-1.67-4.85-4.85C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.88C2.42 3.94 3.93 2.42 7.12 2.27 8.4 2.2 8.78 2.2 12 2.2zm0 3.6a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8zm6.4-10.4a1.44 1.44 0 100 2.9 1.44 1.44 0 000-2.9z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="f-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#safaris">Safari Packages</a></li>
+        <li><a href="#cultural">Cultural Tours</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <p>Travaling Sri Lanka (Pvt) Ltd<br>Main Street, Dambulla 21100<br>Sri Lanka<br><br>
+      <a href="tel:+94771234567">+94 77 123 4567</a><br>
+      <a href="mailto:hello@travalingsl.com">hello@travalingsl.com</a></p>
+    </div>
+    <div>
+      <h4>Safari Season Updates</h4>
+      <p>Get monthly tips on elephant gatherings, leopard sightings and park conditions.</p>
+      <form class="newsletter" id="newsletterForm">
+        <input type="email" placeholder="Your email address" required aria-label="Email">
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Travaling Sri Lanka. All rights reserved. · Licensed tour operator · Department of Wildlife Conservation approved</div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float" href="https://wa.me/94776717541?text=Hi%20Travaling%20Sri%20Lanka!%20I'd%20like%20to%20inquire%20about%20a%20jeep%20safari."
+   target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.6 5.6.6 11.9c0 2 .5 4 1.5 5.7L.5 23.5l6.1-1.6a11.4 11.4 0 005.4 1.4c6.3 0 11.4-5.1 11.4-11.4S18.3.5 12 .5zm0 20.9a9.4 9.4 0 01-4.8-1.3l-.3-.2-3.6 1 1-3.5-.2-.4a9.4 9.4 0 01-1.4-5C2.7 6.7 7 2.4 12 2.4s9.3 4.3 9.3 9.3-4.2 9.7-9.3 9.7zm5.1-7.2c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<!-- Confirmation modal -->
+<div class="modal" id="confirmModal" role="dialog" aria-label="Booking confirmation">
+  <div class="modal-card">
+    <div class="check-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+    <h3>Booking Request Received!</h3>
+    <p>Thank you! Our team will confirm your safari within 30 minutes via WhatsApp or email.</p>
+    <div class="summary" id="summaryBox"><!-- injected by JS --></div>
+    <button class="btn btn-gold" id="closeModal" style="justify-content:center">Wonderful!</button>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   TRAVALING SRI LANKA — APPLICATION LOGIC
+   ============================================================ */
+
+/* ---------- Image fallback: guarantees zero broken images ---------- */
+const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="675"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B4332"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient></defs><rect width="900" height="675" fill="url(#g)"/><circle cx="700" cy="120" r="60" fill="#E09F3E" opacity=".85"/><text x="450" y="350" font-family="Georgia,serif" font-size="42" fill="#FAF9F6" text-anchor="middle">Travaling Sri Lanka</text></svg>');
+function guardImages(root){
+  (root || document).querySelectorAll('img').forEach(img => {
+    img.addEventListener('error', () => { if (img.src !== FALLBACK) img.src = FALLBACK; }, { once: true });
+  });
+}
+
+/* ---------- Sticky navbar + hamburger ---------- */
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 60), { passive: true });
+
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  hamburger.classList.remove('open');
+  navLinks.classList.remove('open');
+}));
+
+/* ---------- Reveal-on-scroll animation ---------- */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => e.isIntersecting && e.target.classList.add('visible'));
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- Gallery + Lightbox ---------- */
+const GALLERY = [
+  { src: 'https://images.unsplash.com/photo-1549366021-9f761d450615?q=80&w=900&auto=format&fit=crop', cap: 'The Gathering — Minneriya National Park' },
+  { src: 'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?q=80&w=900&auto=format&fit=crop', cap: 'Golden hour game drive in the Cultural Triangle' },
+  { src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd92SqfG6866I6jcjSIW7cFMxSiPUxEMk38xFWCczXvA&s=10', cap: 'Reservoir views at Kaudulla National Park' },
+  { src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9GoYc0SSqwRoEWRJjqbAGspp8N_Y5e30zDC41cvA3ow&s=10', cap: 'Ancient ruins of Polonnaruwa, UNESCO World Heritage' },
+  { src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvUAE08WR8E2JWtnQqaHvDmceeA7ZqtLyz3QUHP8j-zQ&s=10', cap: 'Elephant calf with the herd at dawn' },
+  { src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuGxjtqFmv5XB7Y6tg2FAQqtqpA8U7dXwQ057ela2ZlQ&s=10', cap: 'Open-plains tracking with our expert guides' }
+];
+const galleryGrid = document.getElementById('galleryGrid');
+GALLERY.forEach((g, i) => {
+  const item = document.createElement('div');
+  item.className = 'g-item';
+  item.innerHTML = `<img src="${g.src}" alt="${g.cap}" loading="lazy">`;
+  item.addEventListener('click', () => openLightbox(i));
+  galleryGrid.appendChild(item);
+});
+
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCaption = document.getElementById('lbCaption');
+let lbIndex = 0;
+function openLightbox(i){
+  lbIndex = i;
+  lbImg.src = GALLERY[i].src;
+  lbCaption.textContent = GALLERY[i].cap;
+  lightbox.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox(){
+  lightbox.classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('lbPrev').addEventListener('click', () => openLightbox((lbIndex - 1 + GALLERY.length) % GALLERY.length));
+document.getElementById('lbNext').addEventListener('click', () => openLightbox((lbIndex + 1) % GALLERY.length));
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') document.getElementById('lbPrev').click();
+  if (e.key === 'ArrowRight') document.getElementById('lbNext').click();
+});
+
+/* ---------- Booking engine ---------- */
+const TOURS = {
+  minneriya:   { name: 'Minneriya National Park Jeep Safari',        price: 45, fullDay: false },
+  kaudulla:    { name: 'Kaudulla National Park Jeep Safari',         price: 42, fullDay: false },
+  hurulu:      { name: 'Hurulu Eco Park Jeep Safari',                price: 48, fullDay: false },
+  polonnaruwa: { name: 'Polonnaruwa Ancient City + Safari Combo',    price: 85, fullDay: true  }
+};
+const guests = { adults: 2, children: 0 };
+const bTour = document.getElementById('b-tour');
+const bSlot = document.getElementById('b-slot');
+
+/* Live price calculator */
+function recalc(){
+  const t = TOURS[bTour.value];
+  const adultTotal = guests.adults * t.price;
+  const childTotal = Math.round(guests.children * t.price * 0.5);
+  const total = adultTotal + childTotal;
+
+  document.getElementById('priceTotal').textContent = '$' + total;
+  document.getElementById('adultPrice').textContent = t.price;
+
+  let parts = [];
+  if (guests.adults)   parts.push(`${guests.adults} adult${guests.adults > 1 ? 's' : ''} × $${t.price}`);
+  if (guests.children) parts.push(`${guests.children} child${guests.children > 1 ? 'ren' : ''} × $${Math.round(t.price * 0.5)}`);
+  document.getElementById('priceBreakdown').textContent = parts.join(' + ') || 'Select guests';
+
+  /* Full-day combo only makes sense with the full-day slot */
+  const isCombo = bTour.value === 'polonnaruwa';
+  Array.from(bSlot.options).forEach(o => {
+    if (o.value === 'fullday') o.disabled = !isCombo;
+  });
+  if (!isCombo && bSlot.value === 'fullday') bSlot.value = 'morning';
+  if (isCombo) bSlot.value = 'fullday';
+}
+
+/* Guest steppers */
+document.querySelectorAll('.stepper button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const key = btn.dataset.guest;
+    guests[key] = Math.min(10, Math.max(0, guests[key] + Number(btn.dataset.dir)));
+    document.getElementById(key + 'Count').textContent = guests[key];
+    recalc();
+  });
+});
+
+bTour.addEventListener('change', recalc);
+
+/* "Book This Tour" buttons pre-select the package & scroll to form */
+document.querySelectorAll('.book-tour').forEach(btn => {
+  btn.addEventListener('click', () => {
+    bTour.value = btn.dataset.tour;
+    recalc();
+    document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => document.getElementById('b-name').focus({ preventScroll: true }), 800);
+  });
+});
+
+/* Quick search bar → prefill booking form */
+document.getElementById('quickSearch').addEventListener('submit', e => {
+  e.preventDefault();
+  bTour.value = document.getElementById('qs-tour').value;
+  const d = document.getElementById('qs-date').value;
+  if (d) document.getElementById('b-date').value = d;
+  guests.adults = Math.max(1, Number(document.getElementById('qs-guests').value));
+  document.getElementById('adultsCount').textContent = guests.adults;
+  recalc();
+  document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+});
+
+/* Date min = tomorrow (safaris need a little lead time) */
+const tomorrow = new Date(Date.now() + 864e5).toISOString().split('T')[0];
+document.getElementById('b-date').min = tomorrow;
+document.getElementById('qs-date').min = tomorrow;
+
+/* Validation helpers */
+function setValid(id, ok){
+  document.getElementById(id).closest('.form-field').classList.toggle('invalid', !ok);
+  return ok;
+}
+
+/* Submit → confirmation summary */
+document.getElementById('bookingForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const name  = document.getElementById('b-name').value.trim();
+  const email = document.getElementById('b-email').value.trim();
+  const phone = document.getElementById('b-phone').value.trim();
+  const date  = document.getElementById('b-date').value;
+
+  let ok = true;
+  ok = setValid('b-name',  name.length >= 2) && ok;
+  ok = setValid('b-email', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) && ok;
+  ok = setValid('b-phone', phone.replace(/\D/g, '').length >= 7) && ok;
+  ok = setValid('b-date',  !!date) && ok;
+  if (!ok) return;
+
+  const t = TOURS[bTour.value];
+  const total = guests.adults * t.price + Math.round(guests.children * t.price * 0.5);
+  const slotLabel = bSlot.options[bSlot.selectedIndex].text;
+  const fmtDate = new Date(date + 'T00:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+
+  document.getElementById('summaryBox').innerHTML = `
+    <div><span>Guest</span><span>${escapeHtml(name)}</span></div>
+    <div><span>Package</span><span>${t.name}</span></div>
+    <div><span>Date</span><span>${fmtDate}</span></div>
+    <div><span>Slot</span><span>${slotLabel}</span></div>
+    <div><span>Guests</span><span>${guests.adults} adult${guests.adults > 1 ? 's' : ''}${guests.children ? ', ' + guests.children + ' child' + (guests.children > 1 ? 'ren' : '') : ''}</span></div>
+    <div><span>Pickup</span><span>${document.getElementById('b-pickup').value}</span></div>
+    <div class="grand"><span>Estimated Total</span><span>$${total}</span></div>`;
+
+  document.getElementById('confirmModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+});
+function escapeHtml(s){ return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+document.getElementById('closeModal').addEventListener('click', () => {
+  document.getElementById('confirmModal').classList.remove('open');
+  document.body.style.overflow = '';
+});
+document.getElementById('confirmModal').addEventListener('click', e => {
+  if (e.target.id === 'confirmModal') { e.target.classList.remove('open'); document.body.style.overflow = ''; }
+});
+
+/* Newsletter */
+document.getElementById('newsletterForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = '✓ Joined!';
+  e.target.querySelector('input').value = '';
+  setTimeout(() => btn.textContent = 'Join', 2500);
+});
+
+/* Init */
+recalc();
+guardImages();
+</script>
+</body>
+</html>
